@@ -5,7 +5,7 @@
     "2025",
     "2026"
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "apps": [
     {
       "date": "2024-07-22",
@@ -690,6 +690,12 @@
       "name": "roomwalk-cad-review",
       "host": "pages",
       "url": "https://eeman1113.github.io/roomwalk-cad-review/"
+    },
+    {
+      "date": "2026-11-30",
+      "name": "naruto_watch",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/naruto_watch/"
     }
   ]
 }
