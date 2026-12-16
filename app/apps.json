@@ -5,7 +5,7 @@
     "2025",
     "2026"
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "apps": [
     {
       "date": "2024-07-22",
@@ -696,6 +696,12 @@
       "name": "naruto_watch",
       "host": "pages",
       "url": "https://eeman1113.github.io/naruto_watch/"
+    },
+    {
+      "date": "2026-12-15",
+      "name": "storm-passage",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/storm-passage/"
     }
   ]
 }
