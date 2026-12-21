@@ -5,7 +5,7 @@
     "2025",
     "2026"
   ],
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "apps": [
     {
       "date": "2024-07-22",
@@ -518,12 +518,6 @@
       "url": "https://www.nvox3d.ca"
     },
     {
-      "date": "2026-08-30",
-      "name": "aliens",
-      "host": "pages",
-      "url": "https://eeman1113.github.io/aliens/"
-    },
-    {
       "date": "2026-08-31",
       "name": "creative-mantra",
       "host": "vercel",
@@ -708,6 +702,24 @@
       "name": "everland",
       "host": "pages",
       "url": "https://eeman1113.github.io/everland/"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "MacRemote",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/MacRemote/"
+    },
+    {
+      "date": "2026-12-20",
+      "name": "thingsaicannotreplace",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/thingsaicannotreplace/"
+    },
+    {
+      "date": "2026-12-21",
+      "name": "oldschool",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/oldschool/"
     }
   ]
 }
