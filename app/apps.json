@@ -5,7 +5,7 @@
     "2025",
     "2026"
   ],
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "apps": [
     {
       "date": "2024-07-22",
@@ -518,6 +518,12 @@
       "url": "https://www.nvox3d.ca"
     },
     {
+      "date": "2026-08-30",
+      "name": "aliens",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/aliens/"
+    },
+    {
       "date": "2026-08-31",
       "name": "creative-mantra",
       "host": "vercel",
@@ -720,6 +726,12 @@
       "name": "oldschool",
       "host": "pages",
       "url": "https://eeman1113.github.io/oldschool/"
+    },
+    {
+      "date": "2026-12-22",
+      "name": "dumera-legal",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/dumera-legal/"
     }
   ]
 }
