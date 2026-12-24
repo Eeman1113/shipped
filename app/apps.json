@@ -5,7 +5,7 @@
     "2025",
     "2026"
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "apps": [
     {
       "date": "2024-07-22",
@@ -732,6 +732,12 @@
       "name": "dumera-legal",
       "host": "pages",
       "url": "https://eeman1113.github.io/dumera-legal/"
+    },
+    {
+      "date": "2026-12-23",
+      "name": "hide-seek-ppo",
+      "host": "pages",
+      "url": "https://eeman1113.github.io/hide-seek-ppo/"
     }
   ]
 }
